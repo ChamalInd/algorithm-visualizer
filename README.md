@@ -26,7 +26,6 @@ https://github.com/user-attachments/assets/578beddc-5798-4eb3-a131-072c40c987b3
 | Sort | Runs the selected algorithm |
 | Stop | Stops a running sort (use Reset or New Array afterwards) |
 
-Bar colors: light green marks the bars the algorithm is currently looking at, and every bar turns green when the sort finishes.
 
 ## Project structure
 
