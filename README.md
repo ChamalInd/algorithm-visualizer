@@ -101,5 +101,3 @@ python3 -m http.server 8000
 ```
 
 Then open <http://localhost:8000>.
-
-If it fails to load the recent updates, try hard reseting by deleting caches.
