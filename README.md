@@ -101,5 +101,3 @@ python3 -m http.server 8000
 ```
 
 Then open <http://localhost:8000>.
-
-If you changed the C++ code and the page still behaves like the old version, do a hard refresh (Cmd+Shift+R on macOS, Ctrl+Shift+R elsewhere) or tick "Disable cache" in the browser's DevTools Network tab.
