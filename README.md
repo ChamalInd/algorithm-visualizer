@@ -2,7 +2,7 @@
 
 A web page that shows how sorting algorithms work in real time. The algorithms are written in C++, compiled to WebAssembly with Emscripten, and animated in the browser with plain JavaScript.
 
-The C++ code does the sorting and records every step as an event. The JavaScript replays those events on a set of bars, so what you see is exactly what the algorithm did.
+The C++ code does the sorting and records every step as an event. The JavaScript replays those events on a set of bars, so what you see is exactly what the algorithm did step by step.
 
 https://github.com/user-attachments/assets/578beddc-5798-4eb3-a131-072c40c987b3
 
